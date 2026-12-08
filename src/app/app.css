@@ -4,7 +4,8 @@
   color: var(--color-text);
   background: var(--page-background);
   font-family:
-    Inter,
+    'Source Sans 3 Variable',
+    'Source Sans 3',
     ui-sans-serif,
     system-ui,
     -apple-system,
@@ -130,7 +131,7 @@ h1 {
   max-width: 12ch;
   font-size: clamp(2.4rem, 9vw, 5.5rem);
   line-height: 0.95;
-  font-weight: 800;
+  font-weight: 750;
 }
 
 .primary-action {
