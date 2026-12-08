@@ -25,7 +25,7 @@ p {
   box-shadow: 0 0.35rem 0.9rem rgb(var(--shadow-color) / 6%);
   font: inherit;
   font-size: 0.9rem;
-  font-weight: 800;
+  font-weight: 700;
   cursor: pointer;
 }
 
@@ -80,13 +80,14 @@ p {
   border-radius: 0.5rem;
   padding: 0.85rem;
   background: var(--color-surface-raised);
-  box-shadow: 0 1rem 2.2rem rgb(var(--shadow-color) / 32%);
+  box-shadow: 0 1rem 2.2rem rgb(var(--shadow-color) / 24%);
   overflow: hidden;
 }
 
 .favorites-panel h2 {
   color: var(--color-heading);
-  font-size: 1rem;
+  font-size: 1.05rem;
+  font-weight: 700;
   line-height: 1.2;
 }
 
@@ -97,7 +98,9 @@ p {
   padding: 0 0.75rem 0 0;
   list-style: none;
   overflow-y: auto;
+  scrollbar-color: var(--color-accent-border) transparent;
   scrollbar-gutter: stable;
+  scrollbar-width: thin;
 }
 
 .empty-favorites {
@@ -128,7 +131,7 @@ p {
   background: var(--color-surface-raised);
   font: inherit;
   font-size: 0.88rem;
-  font-weight: 800;
+  font-weight: 700;
   cursor: pointer;
 }
 
